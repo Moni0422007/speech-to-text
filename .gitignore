@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+transcript.txt
+recording.wav
+.env
+.DS_Store
